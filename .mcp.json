@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pageduel": {
+      "type": "http",
+      "url": "https://pageduel.com/api/mcp"
+    }
+  }
+}

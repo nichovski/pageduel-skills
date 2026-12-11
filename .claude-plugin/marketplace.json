@@ -1,0 +1,14 @@
+{
+  "name": "pageduel-skills",
+  "owner": {
+    "name": "PageDuel",
+    "email": "hi@pageduel.com"
+  },
+  "plugins": [
+    {
+      "name": "pageduel",
+      "source": "./",
+      "description": "Web analytics, A/B tests and revenue attribution on PageDuel from your AI assistant, through the PageDuel MCP server."
+    }
+  ]
+}

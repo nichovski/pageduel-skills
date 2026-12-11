@@ -1,0 +1,21 @@
+{
+  "name": "pageduel",
+  "version": "1.0.0",
+  "description": "Web analytics, A/B testing and revenue attribution on PageDuel from your AI assistant: read traffic, signups and revenue, check experiment results, and create goals, funnels and experiments. From $9/month, 14-day free trial, no card.",
+  "author": {
+    "name": "PageDuel",
+    "email": "hi@pageduel.com",
+    "url": "https://pageduel.com"
+  },
+  "homepage": "https://pageduel.com/mcp?utm_source=claude-plugin&utm_medium=plugin",
+  "repository": "https://github.com/nichovski/pageduel-skills",
+  "license": "MIT-0",
+  "keywords": [
+    "analytics",
+    "ab-testing",
+    "experiments",
+    "revenue-attribution",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://pageduel.com/privacy"
+}
